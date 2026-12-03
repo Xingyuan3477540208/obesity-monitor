@@ -1,62 +1,58 @@
 {
-  "lastUpdated": "2026-12-02T12:15:34.533760Z",
+  "lastUpdated": "2026-12-03T16:18:42.482141Z",
   "updateFrequency": "daily",
   "stocks": [
     {
       "ticker": "LLY",
       "company": "Eli Lilly and Company",
-      "price": 1376.94,
-      "change": -17.38,
-      "changePercent": -1.25,
+      "price": 1380.93,
+      "change": -29.62,
+      "changePercent": -2.1,
       "marketCap": "1.2T"
     },
     {
       "ticker": "NVO",
       "company": "Novo Nordisk A/S",
-      "price": 40.78,
-      "change": -0.36,
-      "changePercent": -0.88,
-      "marketCap": "179.6B"
+      "price": 41.87,
+      "change": 0.66,
+      "changePercent": 1.6,
+      "marketCap": "184.4B"
     },
     {
       "ticker": "VKTX",
       "company": "Viking Therapeutics, Inc.",
-      "price": 32.83,
-      "change": 0.24,
-      "changePercent": 0.74,
-      "marketCap": "4.2B"
+      "price": 35.16,
+      "change": 0.53,
+      "changePercent": 1.53,
+      "marketCap": "4.5B"
     },
     {
       "ticker": "AMGN",
       "company": "Amgen Inc.",
-      "price": 466.63,
-      "change": 0.11,
-      "changePercent": 0.02,
-      "marketCap": "252.4B"
+      "price": 478.26,
+      "change": -4.14,
+      "changePercent": -0.86,
+      "marketCap": "258.7B"
     },
     {
       "ticker": "RHHBY",
       "company": "Roche Holding AG",
-      "price": 59.08,
-      "change": -1.33,
-      "changePercent": -2.2,
-      "marketCap": "376.6B"
+      "price": 59.98,
+      "change": -0.49,
+      "changePercent": -0.81,
+      "marketCap": "382.3B"
     },
     {
       "ticker": "PFE",
       "company": "Pfizer Inc.",
-      "price": 28.27,
-      "change": -0.32,
-      "changePercent": -1.12,
-      "marketCap": "161.1B"
+      "price": 28.16,
+      "change": -0.45,
+      "changePercent": -1.57,
+      "marketCap": "160.5B"
     }
   ],
   "historicalData": {
     "LLY": [
-      {
-        "date": "2026-06-05",
-        "price": 1128.43
-      },
       {
         "date": "2026-06-08",
         "price": 1146.11
@@ -548,13 +544,17 @@
       {
         "date": "2026-12-01",
         "price": 1376.94
+      },
+      {
+        "date": "2026-12-02",
+        "price": 1410.55
+      },
+      {
+        "date": "2026-12-03",
+        "price": 1380.93
       }
     ],
     "NVO": [
-      {
-        "date": "2026-06-05",
-        "price": 42.42
-      },
       {
         "date": "2026-06-08",
         "price": 40.5
@@ -1046,13 +1046,17 @@
       {
         "date": "2026-12-01",
         "price": 40.78
+      },
+      {
+        "date": "2026-12-02",
+        "price": 41.21
+      },
+      {
+        "date": "2026-12-03",
+        "price": 41.87
       }
     ],
     "VKTX": [
-      {
-        "date": "2026-06-05",
-        "price": 28.45
-      },
       {
         "date": "2026-06-08",
         "price": 29.24
@@ -1544,13 +1548,17 @@
       {
         "date": "2026-12-01",
         "price": 32.83
+      },
+      {
+        "date": "2026-12-02",
+        "price": 34.63
+      },
+      {
+        "date": "2026-12-03",
+        "price": 35.16
       }
     ],
     "AMGN": [
-      {
-        "date": "2026-06-05",
-        "price": 345.55
-      },
       {
         "date": "2026-06-08",
         "price": 341.75
@@ -2042,13 +2050,17 @@
       {
         "date": "2026-12-01",
         "price": 466.63
+      },
+      {
+        "date": "2026-12-02",
+        "price": 482.4
+      },
+      {
+        "date": "2026-12-03",
+        "price": 478.26
       }
     ],
     "RHHBY": [
-      {
-        "date": "2026-06-05",
-        "price": 51.48
-      },
       {
         "date": "2026-06-08",
         "price": 50.55
@@ -2540,13 +2552,17 @@
       {
         "date": "2026-12-01",
         "price": 59.08
+      },
+      {
+        "date": "2026-12-02",
+        "price": 60.47
+      },
+      {
+        "date": "2026-12-03",
+        "price": 59.98
       }
     ],
     "PFE": [
-      {
-        "date": "2026-06-05",
-        "price": 25.22
-      },
       {
         "date": "2026-06-08",
         "price": 24.82
@@ -3038,6 +3054,14 @@
       {
         "date": "2026-12-01",
         "price": 28.27
+      },
+      {
+        "date": "2026-12-02",
+        "price": 28.61
+      },
+      {
+        "date": "2026-12-03",
+        "price": 28.16
       }
     ]
   }
