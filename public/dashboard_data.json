@@ -1,54 +1,54 @@
 {
-  "lastUpdated": "2026-12-18T18:39:31.641073Z",
+  "lastUpdated": "2026-12-19T18:07:24.491857Z",
   "updateFrequency": "daily",
   "stocks": [
     {
       "ticker": "LLY",
       "company": "Eli Lilly and Company",
-      "price": 1314.09,
-      "change": -10.91,
-      "changePercent": -0.82,
+      "price": 1315.0,
+      "change": -10.0,
+      "changePercent": -0.75,
       "marketCap": "1.2T"
     },
     {
       "ticker": "NVO",
       "company": "Novo Nordisk A/S",
-      "price": 38.76,
-      "change": -1.45,
-      "changePercent": -3.61,
-      "marketCap": "170.6B"
+      "price": 38.49,
+      "change": -1.72,
+      "changePercent": -4.28,
+      "marketCap": "169.5B"
     },
     {
       "ticker": "VKTX",
       "company": "Viking Therapeutics, Inc.",
-      "price": 38.51,
-      "change": -1.33,
-      "changePercent": -3.34,
+      "price": 38.78,
+      "change": -1.06,
+      "changePercent": -2.66,
       "marketCap": "4.9B"
     },
     {
       "ticker": "AMGN",
       "company": "Amgen Inc.",
-      "price": 474.29,
-      "change": 2.34,
-      "changePercent": 0.5,
-      "marketCap": "256.5B"
+      "price": 475.54,
+      "change": 3.59,
+      "changePercent": 0.76,
+      "marketCap": "257.2B"
     },
     {
       "ticker": "RHHBY",
       "company": "Roche Holding AG",
-      "price": 57.55,
-      "change": 0.61,
-      "changePercent": 1.07,
-      "marketCap": "366.8B"
+      "price": 57.47,
+      "change": 0.53,
+      "changePercent": 0.93,
+      "marketCap": "366.3B"
     },
     {
       "ticker": "PFE",
       "company": "Pfizer Inc.",
-      "price": 25.85,
-      "change": -0.16,
-      "changePercent": -0.62,
-      "marketCap": "147.3B"
+      "price": 25.79,
+      "change": -0.22,
+      "changePercent": -0.85,
+      "marketCap": "147.0B"
     }
   ],
   "historicalData": {
@@ -559,7 +559,7 @@
       },
       {
         "date": "2026-12-18",
-        "price": 1314.09
+        "price": 1315.0
       }
     ],
     "NVO": [
@@ -1069,7 +1069,7 @@
       },
       {
         "date": "2026-12-18",
-        "price": 38.76
+        "price": 38.49
       }
     ],
     "VKTX": [
@@ -1579,7 +1579,7 @@
       },
       {
         "date": "2026-12-18",
-        "price": 38.51
+        "price": 38.78
       }
     ],
     "AMGN": [
@@ -2089,7 +2089,7 @@
       },
       {
         "date": "2026-12-18",
-        "price": 474.29
+        "price": 475.54
       }
     ],
     "RHHBY": [
@@ -2599,7 +2599,7 @@
       },
       {
         "date": "2026-12-18",
-        "price": 57.55
+        "price": 57.47
       }
     ],
     "PFE": [
@@ -3109,7 +3109,7 @@
       },
       {
         "date": "2026-12-18",
-        "price": 25.85
+        "price": 25.79
       }
     ]
   }
