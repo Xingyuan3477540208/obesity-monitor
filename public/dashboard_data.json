@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T19:47:31.807598Z",
+  "lastUpdated": "2026-12-25T19:34:52.843551Z",
   "updateFrequency": "daily",
   "stocks": [
     {
@@ -37,10 +37,10 @@
     {
       "ticker": "RHHBY",
       "company": "Roche Holding AG",
-      "price": 59.86,
-      "change": 0.66,
-      "changePercent": 1.11,
-      "marketCap": "381.6B"
+      "price": 59.95,
+      "change": 0.75,
+      "changePercent": 1.27,
+      "marketCap": "382.1B"
     },
     {
       "ticker": "PFE",
@@ -2579,7 +2579,7 @@
       },
       {
         "date": "2026-12-24",
-        "price": 59.86
+        "price": 59.95
       }
     ],
     "PFE": [
